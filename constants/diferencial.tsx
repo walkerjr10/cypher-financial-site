@@ -1,6 +1,6 @@
 export const diferencial = {
-    headline: "Todos Têm a Ferramenta. Poucos Têm a Maestria.",
-    subtitle: "AI é como uma batedeira: todos podem ter. Mas quantos fazem um bolo de estrela Michelin?",
+    headline: "A Ferramenta é Acessível. O Método, Não.",
+    subtitle: "AI é como uma batedeira: muitos têm. Mas quantos fazem um bolo de estrela Michelin?",
     quote: "A verdadeira vantagem competitiva não está na tecnologia em si, mas na capacidade de transformá-la em resultados consistentes.",
     finalQuote: "Não é a ferramenta. É o que você faz com ela.",
     tagline: "Cypher tem a receita: Metodologia CY.",
@@ -57,7 +57,7 @@ export const analogias = [
         title: "Confeitaria",
         icon: "CookingPot",
         equality: "Batedeira acessível",
-        insight: "A ferramenta é commodity. A maestria é o diferencial.",
+        insight: "A ferramenta é commodity. O método é o diferencial.",
     },
     {
         id: "2",

@@ -49,7 +49,7 @@ const Diferencial = () => {
 
                     {/* Pirâmide de Escassez */}
                     <div className={styles.piramide}>
-                        <h3 className={styles.piramideTitle}>A Pirâmide da Maestria</h3>
+                        <h3 className={styles.piramideTitle}>A Pirâmide da Excelência</h3>
                         <div className={styles.piramideContainer}>
                             {piramideReversed.map((nivel, index) => {
                                 const IconComponent = iconMap[nivel.icon];
