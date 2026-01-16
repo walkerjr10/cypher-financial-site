@@ -16,7 +16,7 @@ const Footer = () => {
                     <div className={styles.brand}>
                         <div className={styles.logo}>
                             <Image
-                                src="/images/cypherbranding/Logo horizontal - White.png"
+                                src="/images/cypherbranding/logo-horizontal-white.png"
                                 width={160}
                                 height={44}
                                 alt="Cypher Financial"

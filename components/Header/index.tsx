@@ -47,7 +47,7 @@ const Header = () => {
             <Container className={styles.container}>
                 <LinkScroll className={styles.logo} to="home">
                     <Image
-                        src="/images/cypherbranding/Logo horizontal - Color.png"
+                        src="/images/cypherbranding/logo-horizontal-color.png"
                         width={160}
                         height={44}
                         alt="Cypher Financial"

@@ -10,7 +10,7 @@ const Loader = ({ hidden }: Props) => (
     <div className={cn(styles.loader, { [styles.hidden]: hidden })}>
         <div className={styles.logo}>
             <Image
-                src="/images/cypherbranding/Logo horizontal - Color.png"
+                src="/images/cypherbranding/logo-horizontal-color.png"
                 width={324}
                 height={90}
                 alt="Cypher Financial"

@@ -44,7 +44,7 @@ export default function RootLayout({
                 />
                 <meta
                     property="og:image"
-                    content="/images/cypherbranding/Logo horizontal - Color.png"
+                    content="/images/cypherbranding/logo-horizontal-color.png"
                 />
                 <meta name="twitter:card" content="summary_large_image" />
                 <meta
@@ -61,7 +61,7 @@ export default function RootLayout({
                 />
                 <meta
                     name="twitter:image"
-                    content="/images/cypherbranding/Logo horizontal - Color.png"
+                    content="/images/cypherbranding/logo-horizontal-color.png"
                 />
                 <link rel="icon" href="/images/cypherbranding/Favicon.png" />
             </head>
