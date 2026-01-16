@@ -1,0 +1,144 @@
+@import @/styles/helpers
+
+.howItWorks
+    position: relative
+    padding: 120px 0
+    background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%)
+    +t
+        padding: 80px 0
+    +m
+        padding: 60px 0
+
+.head
+    text-align: center
+    max-width: 700px
+    margin: 0 auto 64px
+    +t
+        margin-bottom: 48px
+    +m
+        margin-bottom: 40px
+
+.caption
+    margin-bottom: 16px
+
+.title
+    margin-bottom: 20px
+    +h2
+    color: $p4
+    +m
+        +h3
+
+.subtitle
+    +body-1
+    color: $p5
+    line-height: 1.6
+
+.stepsGrid
+    display: grid
+    grid-template-columns: repeat(4, 1fr)
+    gap: 32px
+    position: relative
+    +t
+        grid-template-columns: repeat(2, 1fr)
+        gap: 40px 24px
+    +m
+        grid-template-columns: 1fr
+        gap: 32px
+
+.stepCard
+    position: relative
+    padding: 32px
+    +glass-card
+    transition: all .3s
+    &:hover
+        +glass-card-hover
+    +m
+        padding: 24px
+        +glass-card-sm
+
+.stepHeader
+    display: flex
+    align-items: center
+    gap: 16px
+    margin-bottom: 20px
+
+.stepIcon
+    display: flex
+    align-items: center
+    justify-content: center
+    width: 56px
+    height: 56px
+    border-radius: 14px
+    color: white
+    flex-shrink: 0
+    +m
+        width: 48px
+        height: 48px
+
+.stepNumber
+    +caption-1
+    color: $p5
+    font-weight: 600
+    text-transform: uppercase
+    letter-spacing: 0.5px
+
+.stepTitle
+    margin-bottom: 12px
+    +h5
+    color: $p4
+    +m
+        font-size: 18px
+
+.stepDesc
+    margin-bottom: 20px
+    +body-2
+    color: $p5
+    line-height: 1.6
+    +m
+        font-size: 14px
+
+.tags
+    display: flex
+    flex-wrap: wrap
+    gap: 8px
+
+.tag
+    padding: 6px 12px
+    background: $s3
+    border-radius: 100px
+    +caption-2
+    color: $p5
+    +m
+        padding: 4px 10px
+        font-size: 11px
+
+// Connector between steps (desktop only)
+.connector
+    display: none
+    +d
+        display: block
+        position: absolute
+        top: 60px
+        right: -16px
+        width: 32px
+        height: 2px
+        z-index: 1
+    +t
+        display: none
+
+.connectorLine
+    position: absolute
+    top: 0
+    left: 0
+    width: 100%
+    height: 2px
+    background: linear-gradient(to right, rgba($p1, 0.3), rgba($p1, 0.1))
+
+.connectorDot
+    position: absolute
+    top: -3px
+    right: 0
+    width: 8px
+    height: 8px
+    background: $p1
+    border-radius: 50%

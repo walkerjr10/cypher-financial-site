@@ -1,0 +1,38 @@
+export const steps = [
+    {
+        id: "1",
+        step: 1,
+        title: "Coleta de Dados",
+        icon: "Broadcast",
+        gradient: "linear-gradient(135deg, #3B82F6, #6366F1)",
+        description: "Dados de múltiplas fontes são coletados simultaneamente: price feeds, social media, blockchain, news, e indicadores macro.",
+        tags: ["APIs em tempo real", "Websocket connections", "Data normalization"],
+    },
+    {
+        id: "2",
+        step: 2,
+        title: "Processamento Paralelo",
+        icon: "FlowArrow",
+        gradient: "linear-gradient(135deg, #A855F7, #EC4899)",
+        description: "7 Hives processam os dados em paralelo, cada um focando em uma dimensão específica da análise.",
+        tags: ["Concurrent execution", "Dimension isolation", "Independent validation"],
+    },
+    {
+        id: "3",
+        step: 3,
+        title: "Validação Proprietária",
+        icon: "Funnel",
+        gradient: "linear-gradient(135deg, #10B981, #14B8A6)",
+        description: "Cada Hive aplica um processo proprietário de validação em múltiplas etapas que garante consistência e qualidade dos outputs.",
+        tags: ["Multi-stage validation", "Quality assurance", "Refinamento contínuo"],
+    },
+    {
+        id: "4",
+        step: 4,
+        title: "Síntese Final",
+        icon: "Rocket",
+        gradient: "linear-gradient(135deg, #F97316, #F59E0B)",
+        description: "Cypher Core agrega outputs dos 6 Hives usando Mixture of Agents, ponderando por confidence score para decisão final.",
+        tags: ["Weighted consensus", "Confidence scoring", "Final recommendation"],
+    },
+];

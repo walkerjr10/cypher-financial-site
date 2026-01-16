@@ -1,0 +1,235 @@
+@import @/styles/helpers
+
+.architecture
+    position: relative
+    padding: 120px 0
+    background: linear-gradient(180deg, #F8FAFC 0%, #F1F5F9 100%)
+    +t
+        padding: 80px 0
+    +m
+        padding: 60px 0
+
+.head
+    text-align: center
+    max-width: 700px
+    margin: 0 auto 64px
+    +t
+        margin-bottom: 48px
+    +m
+        margin-bottom: 40px
+
+.caption
+    margin-bottom: 16px
+
+.title
+    margin-bottom: 20px
+    +h2
+    color: $p4
+    +m
+        +h3
+
+.subtitle
+    +body-1
+    color: $p5
+    line-height: 1.6
+
+// Core Features
+.coreFeatures
+    display: grid
+    grid-template-columns: repeat(3, 1fr)
+    gap: 24px
+    margin-bottom: 80px
+    +t
+        grid-template-columns: 1fr
+        margin-bottom: 60px
+    +m
+        gap: 16px
+        margin-bottom: 48px
+
+.coreCard
+    padding: 40px 32px
+    +glass-card
+    text-align: center
+    transition: all .3s
+    &:hover
+        +glass-card-hover
+    +m
+        padding: 32px 24px
+        +glass-card-sm
+
+.coreIcon
+    display: flex
+    align-items: center
+    justify-content: center
+    width: 64px
+    height: 64px
+    margin: 0 auto 20px
+    background: $blue-50
+    border-radius: 16px
+    color: $p1
+    +m
+        width: 56px
+        height: 56px
+
+.coreTitle
+    margin-bottom: 12px
+    +h5
+    color: $p4
+    +m
+        font-size: 18px
+
+.coreDesc
+    +body-2
+    color: $p5
+    line-height: 1.6
+
+// Section Title
+.sectionTitle
+    text-align: center
+    margin-bottom: 40px
+    +h3
+    color: $p4
+    +m
+        margin-bottom: 32px
+        font-size: 24px
+
+// Patterns Grid
+.patternsSection
+    margin-bottom: 80px
+    +t
+        margin-bottom: 60px
+    +m
+        margin-bottom: 48px
+
+.patternsGrid
+    display: grid
+    grid-template-columns: repeat(2, 1fr)
+    gap: 24px
+    +t
+        grid-template-columns: 1fr
+    +m
+        gap: 16px
+
+.patternCard
+    display: flex
+    gap: 20px
+    padding: 28px
+    +glass-card-sm
+    transition: all .3s
+    &:hover
+        +glass-card-hover
+    +m
+        padding: 20px
+        gap: 16px
+
+.patternIcon
+    display: flex
+    align-items: center
+    justify-content: center
+    width: 48px
+    height: 48px
+    background: $blue-50
+    border-radius: 12px
+    color: $p1
+    flex-shrink: 0
+    +m
+        width: 40px
+        height: 40px
+
+.patternContent
+    flex: 1
+    min-width: 0
+
+.patternTitle
+    margin-bottom: 8px
+    +base-bold
+    color: $p4
+    +m
+        font-size: 15px
+
+.patternDesc
+    margin-bottom: 12px
+    +body-2
+    color: $p5
+    line-height: 1.5
+    +m
+        font-size: 13px
+
+.patternDetails
+    display: flex
+    flex-direction: column
+    gap: 6px
+    li
+        display: flex
+        align-items: center
+        gap: 8px
+        +caption-1
+        color: $p5
+        svg
+            color: $p3
+            flex-shrink: 0
+        +m
+            font-size: 12px
+
+// Models Section
+.modelsSection
+    // No extra margin needed
+
+.modelsGrid
+    display: grid
+    grid-template-columns: repeat(3, 1fr)
+    gap: 24px
+    +t
+        grid-template-columns: 1fr
+    +m
+        gap: 16px
+
+.modelCard
+    padding: 32px
+    +glass-card
+    text-align: center
+    transition: all .3s
+    &:hover
+        +glass-card-hover
+    +m
+        padding: 24px
+        +glass-card-sm
+
+.modelIcon
+    display: flex
+    align-items: center
+    justify-content: center
+    width: 64px
+    height: 64px
+    margin: 0 auto 20px
+    background: $blue-50
+    border-radius: 16px
+    color: $p1
+    +m
+        width: 56px
+        height: 56px
+
+.modelName
+    margin-bottom: 12px
+    +h5
+    color: $p4
+    +m
+        font-size: 18px
+
+.modelDesc
+    margin-bottom: 16px
+    +body-2
+    color: $p5
+    line-height: 1.6
+    +m
+        font-size: 14px
+
+.modelTech
+    display: inline-block
+    padding: 6px 16px
+    background: $blue-50
+    border: 1px solid $blue-100
+    border-radius: 100px
+    +caption-1
+    color: $p1
+    font-weight: 600

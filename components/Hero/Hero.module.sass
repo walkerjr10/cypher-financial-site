@@ -1,0 +1,383 @@
+@import @/styles/helpers
+
+.hero
+    position: relative
+    padding: 180px 0 100px
+    min-height: 100vh
+    display: flex
+    align-items: center
+    overflow: hidden
+    background: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%)
+    +t
+        padding: 140px 0 80px
+    +m
+        padding: 120px 0 60px
+        min-height: auto
+
+.content
+    position: relative
+    z-index: 2
+    display: flex
+    flex-direction: column
+    gap: 80px
+    +t
+        gap: 60px
+    +m
+        gap: 40px
+
+.mainSection
+    display: grid
+    grid-template-columns: 1fr 1fr
+    gap: 60px
+    align-items: center
+    +t
+        grid-template-columns: 1fr
+        gap: 48px
+    +m
+        gap: 32px
+
+.inner
+    max-width: 600px
+    +t
+        max-width: 100%
+        text-align: center
+    +m
+        text-align: left
+
+.badge
+    display: inline-flex
+    align-items: center
+    gap: 8px
+    padding: 8px 16px
+    margin-bottom: 24px
+    background: rgba($p1, 0.1)
+    border: 1px solid rgba($p1, 0.3)
+    border-radius: 100px
+    +caption-1
+    color: $p1
+    font-weight: 600
+    +m
+        padding: 6px 12px
+        font-size: 11px
+
+.title
+    margin-bottom: 24px
+    +h1
+    color: $p4
+    line-height: 1.1
+    +t
+        +h2
+    +m
+        font-size: 36px
+        line-height: 1.2
+
+.highlight
+    background: linear-gradient(135deg, $p1, $p2)
+    -webkit-background-clip: text
+    -webkit-text-fill-color: transparent
+    background-clip: text
+
+.subtitle
+    max-width: 600px
+    margin-bottom: 40px
+    +body-1
+    color: $p5
+    line-height: 1.6
+    +t
+        max-width: 100%
+        margin-left: auto
+        margin-right: auto
+    +m
+        margin-bottom: 32px
+        font-size: 16px
+
+.actions
+    display: flex
+    gap: 16px
+    flex-wrap: wrap
+    +t
+        justify-content: center
+    +m
+        flex-direction: column
+
+.primaryBtn
+    display: inline-flex
+    align-items: center
+    gap: 10px
+    padding: 16px 32px
+    background: $g2
+    border: none
+    border-radius: 12px
+    +base-bold
+    color: white
+    cursor: pointer
+    transition: all .3s
+    box-shadow: 0 4px 14px rgba($p1, 0.3)
+    &:hover
+        transform: translateY(-2px)
+        box-shadow: 0 8px 24px rgba($p1, 0.4)
+    +m
+        justify-content: center
+        padding: 14px 24px
+
+.secondaryBtn
+    display: inline-flex
+    align-items: center
+    gap: 10px
+    padding: 16px 32px
+    background: $s1
+    border: 1px solid $border-light
+    border-radius: 12px
+    +base-bold
+    color: $p4
+    cursor: pointer
+    transition: all .3s
+    &:hover
+        border-color: $p1
+        background: $blue-50
+        color: $p1
+    +m
+        justify-content: center
+        padding: 14px 24px
+
+// Crypto Orbit Visual
+.visual
+    position: relative
+    display: flex
+    align-items: center
+    justify-content: center
+    +t
+        order: -1
+
+.cryptoOrbit
+    position: relative
+    width: 450px
+    height: 450px
+    display: flex
+    align-items: center
+    justify-content: center
+    +d
+        width: 380px
+        height: 380px
+    +t
+        width: 350px
+        height: 350px
+    +m
+        width: 280px
+        height: 280px
+
+.orbitRing
+    position: absolute
+    inset: 0
+    border: 2px dashed rgba($p1, 0.2)
+    border-radius: 50%
+    animation: spin 40s linear infinite
+
+.orbitRing2
+    position: absolute
+    inset: 40px
+    border: 1px solid rgba($p1, 0.1)
+    border-radius: 50%
+    animation: spin 60s linear infinite reverse
+
+@keyframes spin
+    from
+        transform: rotate(0deg)
+    to
+        transform: rotate(360deg)
+
+// Center BTC Icon
+.centerIcon
+    position: absolute
+    top: 50%
+    left: 50%
+    transform: translate(-50%, -50%)
+    z-index: 10
+    display: flex
+    align-items: center
+    justify-content: center
+    width: 120px
+    height: 120px
+    background: white
+    border-radius: 50%
+    box-shadow: 0 8px 32px rgba($p1, 0.2), 0 0 60px rgba($p1, 0.1)
+    animation: floatCenter 4s ease-in-out infinite
+    +m
+        width: 80px
+        height: 80px
+        svg
+            width: 50px !important
+            height: 50px !important
+
+@keyframes floatCenter
+    0%, 100%
+        transform: translate(-50%, -50%) scale(1)
+    50%
+        transform: translate(-50%, -50%) scale(1.05)
+
+// Orbiting Icons - ETH and SOL on the dashed ring
+.orbitingIcons
+    position: absolute
+    inset: 0
+    animation: spin 30s linear infinite
+
+.orbitIcon
+    position: absolute
+    display: flex
+    align-items: center
+    justify-content: center
+    width: 72px
+    height: 72px
+    background: white
+    border-radius: 50%
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1)
+    transition: all .3s
+    &:hover
+        transform: scale(1.1)
+        box-shadow: 0 8px 24px rgba($p1, 0.2)
+    +m
+        width: 56px
+        height: 56px
+        svg
+            width: 36px !important
+            height: 36px !important
+
+// Position 2 icons on opposite sides (180° apart)
+.orbit1
+    top: -36px
+    left: 50%
+    transform: translateX(-50%)
+    animation: counterSpin 30s linear infinite
+    +m
+        top: -28px
+
+.orbit2
+    bottom: -36px
+    left: 50%
+    transform: translateX(-50%)
+    animation: counterSpin 30s linear infinite
+    +m
+        bottom: -28px
+
+@keyframes counterSpin
+    from
+        transform: rotate(0deg)
+    to
+        transform: rotate(-360deg)
+
+@keyframes counterSpinReverse
+    from
+        transform: rotate(0deg)
+    to
+        transform: rotate(360deg)
+
+.centerGlow
+    position: absolute
+    top: 50%
+    left: 50%
+    transform: translate(-50%, -50%)
+    width: 200px
+    height: 200px
+    background: radial-gradient(circle, rgba($p1, 0.15) 0%, transparent 70%)
+    filter: blur(40px)
+    animation: pulse 3s ease-in-out infinite
+    +m
+        width: 120px
+        height: 120px
+
+@keyframes pulse
+    0%, 100%
+        opacity: 0.5
+        transform: translate(-50%, -50%) scale(1)
+    50%
+        opacity: 1
+        transform: translate(-50%, -50%) scale(1.2)
+
+// Stats Grid
+.statsGrid
+    display: grid
+    grid-template-columns: repeat(4, 1fr)
+    gap: 24px
+    +t
+        grid-template-columns: repeat(2, 1fr)
+    +m
+        gap: 16px
+
+.statCard
+    position: relative
+    padding: 32px
+    +glass-card
+    text-align: center
+    transition: all .3s
+    &:hover
+        +glass-card-hover
+    +m
+        padding: 24px 16px
+        +glass-card-sm
+
+.statValue
+    display: flex
+    align-items: baseline
+    justify-content: center
+    gap: 4px
+    margin-bottom: 8px
+    +h2
+    color: $p1
+    font-weight: 700
+    +m
+        font-size: 32px
+
+.suffix
+    +h4
+    +m
+        font-size: 20px
+
+.statLabel
+    margin-bottom: 4px
+    +base-bold
+    color: $p4
+    +m
+        font-size: 13px
+
+.statDesc
+    +caption-1
+    color: $p5
+    +m
+        font-size: 11px
+
+// Background Elements
+.backgroundElements
+    position: absolute
+    inset: 0
+    pointer-events: none
+    overflow: hidden
+
+.gradientOrb1
+    position: absolute
+    top: 10%
+    right: -10%
+    width: 600px
+    height: 600px
+    background: radial-gradient(circle, rgba($p1, 0.08) 0%, transparent 70%)
+    filter: blur(80px)
+    +m
+        width: 300px
+        height: 300px
+
+.gradientOrb2
+    position: absolute
+    bottom: 0
+    left: -10%
+    width: 500px
+    height: 500px
+    background: radial-gradient(circle, rgba($p3, 0.06) 0%, transparent 70%)
+    filter: blur(80px)
+    +m
+        width: 250px
+        height: 250px
+
+.gridLines
+    position: absolute
+    inset: 0
+    background-image: linear-gradient(rgba($p1, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba($p1, 0.03) 1px, transparent 1px)
+    background-size: 60px 60px

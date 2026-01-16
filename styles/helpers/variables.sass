@@ -1,0 +1,92 @@
+$inter: var(--font-inter)
+$poppins: var(--font-poppins)
+
+// ========================================
+// CYPHER FINANCIAL - LIGHT THEME (Padrão)
+// Branco com Azul
+// ========================================
+
+// Primary Colors (Azul)
+$p1: #2563EB
+$p2: #1D4ED8
+$p3: #3B82F6
+$p4: #0F172A
+$p5: #64748B
+
+// Background Colors (Branco/Claro)
+$s1: #FFFFFF
+$s2: #F8FAFC
+$s3: #F1F5F9
+$s4: #E2E8F0
+$s5: #CBD5E1
+
+// Text Colors
+$text-dark: #0F172A
+$text-medium: #334155
+$text-light: #64748B
+$text-muted: #94A3B8
+
+// Base Gradients (Light theme)
+$g1: linear-gradient(rgba(#2563EB, .1), transparent)
+$g2: linear-gradient(135deg, #2563EB, #1D4ED8)
+$g3: linear-gradient(135deg, #EFF6FF, #DBEAFE)
+$g4: linear-gradient(135deg, #F8FAFC, #F1F5F9)
+$g5: linear-gradient(#F1F5F9, #E2E8F0)
+$g6: linear-gradient(#FFFFFF, #F8FAFC)
+$g7: linear-gradient(135deg, #FFFFFF, #F8FAFC)
+$g8: linear-gradient(to right, transparent, #2563EB, transparent)
+$g9: linear-gradient(#FFFFFF, transparent)
+
+// Hive Gradients (Cypher Financial)
+$hive-tecnico: linear-gradient(135deg, #3B82F6, #6366F1)
+$hive-sentimento: linear-gradient(135deg, #A855F7, #EC4899)
+$hive-onchain: linear-gradient(135deg, #10B981, #14B8A6)
+$hive-momentum: linear-gradient(135deg, #F97316, #F59E0B)
+$hive-risco: linear-gradient(135deg, #EF4444, #F43F5E)
+$hive-macro: linear-gradient(135deg, #06B6D4, #3B82F6)
+$hive-secreto: linear-gradient(135deg, #6B7280, #374151)
+
+// Accent Colors
+$accent-blue: #2563EB
+$accent-light-blue: #3B82F6
+$accent-green: #10B981
+$accent-purple: #A855F7
+$accent-orange: #F97316
+$accent-red: #EF4444
+$accent-cyan: #06B6D4
+
+// Blue variations (para elementos em azul)
+$blue-50: #EFF6FF
+$blue-100: #DBEAFE
+$blue-200: #BFDBFE
+$blue-500: #3B82F6
+$blue-600: #2563EB
+$blue-700: #1D4ED8
+$blue-900: #1E3A8A
+
+// Border colors
+$border-light: #E2E8F0
+$border-medium: #CBD5E1
+$border-blue: rgba(#2563EB, 0.2)
+
+// Glassmorphism mixins (css.glass values)
+=glass-card
+    background: rgba(255, 255, 255, 0.27)
+    border-radius: 16px
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1)
+    backdrop-filter: blur(7.4px)
+    -webkit-backdrop-filter: blur(7.4px)
+    border: 1px solid rgba(255, 255, 255, 0.3)
+
+=glass-card-hover
+    background: rgba(255, 255, 255, 0.4)
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.15)
+    transform: translateY(-4px)
+
+=glass-card-sm
+    background: rgba(255, 255, 255, 0.27)
+    border-radius: 12px
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1)
+    backdrop-filter: blur(7.4px)
+    -webkit-backdrop-filter: blur(7.4px)
+    border: 1px solid rgba(255, 255, 255, 0.3)

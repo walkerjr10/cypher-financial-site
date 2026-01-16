@@ -1,0 +1,44 @@
+@import @/styles/helpers
+
+.marquee
+    position: relative
+    overflow: hidden
+    padding: 20px 0
+    background: $g2
+    +m
+        padding: 16px 0
+
+.track
+    display: flex
+    width: 100%
+    overflow: hidden
+
+.content
+    display: flex
+    animation: scroll 30s linear infinite
+    white-space: nowrap
+    &:hover
+        animation-play-state: paused
+
+@keyframes scroll
+    0%
+        transform: translateX(0)
+    100%
+        transform: translateX(-50%)
+
+.item
+    display: inline-flex
+    align-items: center
+    padding: 0 8px
+    +base-bold
+    color: white
+    text-transform: uppercase
+    letter-spacing: 0.05em
+    +m
+        font-size: 12px
+
+.separator
+    margin: 0 16px
+    color: rgba(white, 0.5)
+    +m
+        margin: 0 12px

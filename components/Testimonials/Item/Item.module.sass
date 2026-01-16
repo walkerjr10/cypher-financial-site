@@ -1,0 +1,79 @@
+@import @/styles/helpers
+
+.item
+    position: relative
+    padding: 42px 52px 52px
+    +m
+        padding: 42px 0 52px
+    &:last-child
+        &:after
+            display: none
+            +m
+                display: block
+    &:after
+        content: ""
+        position: absolute
+        bottom: 0
+        right: 0
+        width: 100vw
+        height: 2px
+        background: $s2
+        +m
+            right: -16px
+
+.metric
+    position: absolute
+    top: 42px
+    right: 52px
+    padding: 6px 12px
+    background: $blue-50
+    border: 1px solid $border-blue
+    border-radius: 20px
+    +caption-1
+    color: $p1
+    font-weight: 600
+    +m
+        top: 16px
+        right: 0
+        padding: 4px 10px
+        font-size: 11px
+
+.quote
+    margin-bottom: 30px
+    padding-right: 100px
+    +h6
+    color: $p4
+    +m
+        padding-right: 0
+
+.details
+    display: flex
+    align-items: center
+    +d
+        margin-right: -32px
+
+.avatar
+    flex-shrink: 0
+    display: flex
+    align-items: center
+    justify-content: center
+    width: 64px
+    height: 64px
+    margin-right: 16px
+    background: $g2
+    border: 2px solid $blue-100
+    border-radius: 50%
+    span
+        font-size: 24px
+        font-weight: 700
+        color: white
+
+.name
+    margin-bottom: 2px
+    +body-2
+    color: $p4
+    font-weight: 600
+
+.role
+    +caption-1
+    color: $p5
